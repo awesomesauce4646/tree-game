@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d08rnf5ug1nph"]
 
-[ext_resource type="Script" uid="uid://dgccf5u40juvn" path="res://main.gd" id="1_sugp2"]
+[ext_resource type="Script" uid="uid://dgccf5u40juvn" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="Texture2D" uid="uid://bybp0yod86wym" path="res://images/tree.png" id="2_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://bmdb0gyumoo0c" path="res://images/ornament1.png" id="4_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://o2krtweh2ow4" path="res://images/ornament2.png" id="4_o6xl0"]
@@ -9,6 +9,7 @@
 [ext_resource type="FontFile" uid="uid://biyxs8jkavh4o" path="res://DynaPuff-VariableFont_wdth,wght.ttf" id="5_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="5_tipki"]
 [ext_resource type="StyleBox" uid="uid://cruhxy0sjxpuw" path="res://greenbutton.tres" id="8_85g3d"]
+[ext_resource type="AudioStream" uid="uid://covuj6oat66on" path="res://dragon-studio-bells-jingling-2-372467_Jw2uxJv4.mp3" id="10_choun"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85g3d"]
 bg_color = Color(0, 0.31764707, 0.21176471, 1)
@@ -58,8 +59,8 @@ gravity = Vector2(10, 980)
 visible = false
 offset_left = 716.0
 offset_top = 203.0
-offset_right = 833.0
-offset_bottom = 305.0
+offset_right = 1008.0
+offset_bottom = 426.0
 theme_override_constants/outline_size = 10
 theme_override_fonts/normal_font = ExtResource("4_tefeu")
 theme_override_font_sizes/normal_font_size = 80
@@ -546,6 +547,11 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_85g3d")
 theme_override_styles/hover = SubResource("StyleBoxFlat_choun")
 text = "SHOP
 "
+
+[node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=571992675]
+stream = ExtResource("10_choun")
+volume_db = 4.761
+max_polyphony = 8
 
 [connection signal="button_down" from="TreeClicker" to="." method="_on_tree_clicker_button_down"]
 [connection signal="button_up" from="TreeClicker" to="." method="_on_tree_clicker_button_up"]

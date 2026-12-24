@@ -21,7 +21,7 @@ var snow_timer = 0.0
 @onready var greenFour = $TreeClicker/OrnamentGreen4
 @onready var snow = $SnowParticles
 @onready var clickPointsText = $ClickPoints
-
+@onready var sound = $Jingle
 
 var treeScale: Vector2
 
@@ -67,6 +67,7 @@ func _on_shop_button_pressed() -> void:
 
 
 func _on_tree_clicker_button_down() -> void:
+	sound.play()
 	clicked = true
 	snow.speed_scale = 0.5
 	snow_timer = .75
