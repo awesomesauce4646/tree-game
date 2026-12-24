@@ -16,7 +16,7 @@ border_width_bottom = 10
 border_color = Color(1, 1, 1, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bdmwb"]
-bg_color = Color(0, 0.31693733, 0.28555524, 0.47058824)
+bg_color = Color(0, 0.41960785, 0.28627452, 1)
 border_width_left = 5
 border_width_top = 5
 border_width_right = 5
@@ -143,4 +143,5 @@ text = "MAIN"
 
 [connection signal="pressed" from="PinkBuy" to="." method="_on_pink_buy_pressed"]
 [connection signal="pressed" from="BlueBuy" to="." method="_on_blue_buy_pressed"]
+[connection signal="pressed" from="GreenBuy" to="." method="_on_green_buy_pressed"]
 [connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]

@@ -8,7 +8,10 @@ extends Node2D
 func _ready() -> void:
 	if Global.pinkBought:
 		pinkButton.text = "BOUGHT"
-
+	if Global.blueBought:
+		blueButton.text = "BOUGHT"
+	if Global.greenBought:
+		greenButton.text = "BOUGHT"
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -41,3 +44,15 @@ func _on_blue_buy_pressed() -> void:
 		blueButton.text = "BOUGHT"
 	else:
 		blueButton.text = "CAN'T BUY"
+
+
+func _on_green_buy_pressed() -> void:
+	if Global.points >= 500 and not Global.greenBought:
+		Global.clickAmount = Global.clickAmount + 15
+		greenButton.text = "BOUGHT"
+		Global.points = Global.points - 500
+		Global.greenBought = true
+	elif Global.greenBought:
+		greenButton.text = "BOUGHT"
+	else:
+		greenButton.text = "CAN'T BUY"

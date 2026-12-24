@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://2oajsy5smbo4" path="res://images/snow.png" id="4_tbgi4"]
 [ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="4_tefeu"]
 [ext_resource type="FontFile" uid="uid://biyxs8jkavh4o" path="res://DynaPuff-VariableFont_wdth,wght.ttf" id="5_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="5_tipki"]
 
 [node name="Main" type="Node2D" unique_id=778617934]
 script = ExtResource("1_sugp2")
@@ -29,61 +30,141 @@ stretch_mode = 0
 [node name="OrnamentPink" type="TextureRect" parent="TreeClicker" unique_id=583375066]
 visible = false
 layout_mode = 0
-offset_left = 40.0
-offset_top = 286.0
-offset_right = 84.0
-offset_bottom = 331.0
+offset_left = 22.0
+offset_top = 304.0
+offset_right = 66.0
+offset_bottom = 349.0
 texture = ExtResource("4_jyhfs")
 expand_mode = 1
 
 [node name="OrnamentPink2" type="TextureRect" parent="TreeClicker" unique_id=615659196]
 visible = false
 layout_mode = 0
-offset_left = 113.0
-offset_top = 168.0
-offset_right = 157.0
-offset_bottom = 213.0
+offset_left = 225.0
+offset_top = 190.0
+offset_right = 269.0
+offset_bottom = 235.0
 texture = ExtResource("4_jyhfs")
 expand_mode = 1
 
 [node name="OrnamentPink3" type="TextureRect" parent="TreeClicker" unique_id=1372592896]
 visible = false
 layout_mode = 0
-offset_left = 241.0
-offset_top = 219.0
-offset_right = 285.0
-offset_bottom = 264.0
+offset_left = 115.0
+offset_top = 271.0
+offset_right = 159.0
+offset_bottom = 316.0
 texture = ExtResource("4_jyhfs")
 expand_mode = 1
 
 [node name="OrnamentBlue" type="TextureRect" parent="TreeClicker" unique_id=309371123]
 visible = false
 layout_mode = 0
-offset_left = 147.0
-offset_top = 262.0
-offset_right = 189.0
-offset_bottom = 306.0
+offset_left = 95.0
+offset_top = 335.0
+offset_right = 137.0
+offset_bottom = 379.0
 texture = ExtResource("4_o6xl0")
 expand_mode = 1
 
 [node name="OrnamentBlue2" type="TextureRect" parent="TreeClicker" unique_id=473597438]
 visible = false
 layout_mode = 0
-offset_left = 186.0
-offset_top = 130.0
-offset_right = 228.0
-offset_bottom = 174.0
+offset_left = 191.0
+offset_top = 289.0
+offset_right = 233.0
+offset_bottom = 333.0
 texture = ExtResource("4_o6xl0")
 expand_mode = 1
 
 [node name="OrnamentBlue3" type="TextureRect" parent="TreeClicker" unique_id=1771893120]
 visible = false
 layout_mode = 0
-offset_left = 289.0
-offset_top = 280.0
-offset_right = 331.0
-offset_bottom = 324.0
+offset_left = 297.0
+offset_top = 294.0
+offset_right = 339.0
+offset_bottom = 338.0
 texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="OrnamentGreen" type="TextureRect" parent="TreeClicker" unique_id=83035863]
+visible = false
+layout_mode = 0
+offset_left = 239.0
+offset_top = 333.0
+offset_right = 279.0
+offset_bottom = 376.0
+texture = ExtResource("5_tipki")
+expand_mode = 1
+
+[node name="OrnamentGreen2" type="TextureRect" parent="TreeClicker" unique_id=1608967292]
+visible = false
+layout_mode = 0
+offset_left = 247.0
+offset_top = 253.0
+offset_right = 287.0
+offset_bottom = 296.0
+texture = ExtResource("5_tipki")
+expand_mode = 1
+
+[node name="OrnamentGreen3" type="TextureRect" parent="TreeClicker" unique_id=2121089286]
+visible = false
+layout_mode = 0
+offset_left = 56.0
+offset_top = 255.0
+offset_right = 96.0
+offset_bottom = 298.0
+texture = ExtResource("5_tipki")
+expand_mode = 1
+
+[node name="OrnamentPink4" type="TextureRect" parent="TreeClicker" unique_id=33230821]
+visible = false
+layout_mode = 0
+offset_left = 171.0
+offset_top = 361.0
+offset_right = 215.0
+offset_bottom = 406.0
+texture = ExtResource("4_jyhfs")
+expand_mode = 1
+
+[node name="OrnamentGreen4" type="TextureRect" parent="TreeClicker" unique_id=1652850750]
+visible = false
+layout_mode = 0
+offset_left = 155.0
+offset_top = 220.0
+offset_right = 195.0
+offset_bottom = 263.0
+texture = ExtResource("5_tipki")
+expand_mode = 1
+
+[node name="OrnamentBlue4" type="TextureRect" parent="TreeClicker" unique_id=1061918873]
+visible = false
+layout_mode = 0
+offset_left = 92.0
+offset_top = 188.0
+offset_right = 134.0
+offset_bottom = 232.0
+texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="OrnamentBlue5" type="TextureRect" parent="TreeClicker" unique_id=1382082706]
+visible = false
+layout_mode = 0
+offset_left = 191.0
+offset_top = 144.0
+offset_right = 233.0
+offset_bottom = 188.0
+texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="OrnamentPink5" type="TextureRect" parent="TreeClicker" unique_id=900649135]
+visible = false
+layout_mode = 0
+offset_left = 130.0
+offset_top = 138.0
+offset_right = 174.0
+offset_bottom = 183.0
+texture = ExtResource("4_jyhfs")
 expand_mode = 1
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=387494168]
