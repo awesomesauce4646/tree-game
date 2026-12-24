@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://c8jbkkcdv1bip"]
+
+[ext_resource type="Texture2D" uid="uid://bmdb0gyumoo0c" path="res://images/ornament1.png" id="1_1l46r"]
+[ext_resource type="Script" uid="uid://ci1tgujcarsk" path="res://scenes/shop.gd" id="1_032fp"]
+[ext_resource type="FontFile" uid="uid://biyxs8jkavh4o" path="res://DynaPuff-VariableFont_wdth,wght.ttf" id="2_8r1wq"]
+[ext_resource type="Texture2D" uid="uid://o2krtweh2ow4" path="res://images/ornament2.png" id="2_032fp"]
+[ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="3_2fc2m"]
+[ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="5_2fc2m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7304a"]
+bg_color = Color(0.9999997, 0.015384224, 0.19587177, 0.50980395)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bdmwb"]
+bg_color = Color(0, 0.31693733, 0.28555524, 0.47058824)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+
+[node name="Shop" type="Node2D" unique_id=1388141772]
+script = ExtResource("1_032fp")
+
+[node name="Background" type="ColorRect" parent="." unique_id=274830858]
+offset_right = 1151.0
+offset_bottom = 648.0
+color = Color(0, 0.42093447, 0.28520456, 1)
+
+[node name="ShopBackground" type="Panel" parent="." unique_id=2095739577]
+offset_left = 34.0
+offset_top = 33.0
+offset_right = 1114.0
+offset_bottom = 615.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7304a")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=248308188]
+offset_left = 491.0
+offset_top = 58.0
+offset_right = 677.0
+offset_bottom = 148.0
+theme_override_fonts/normal_font = ExtResource("2_8r1wq")
+theme_override_font_sizes/normal_font_size = 64
+text = "SHOP"
+
+[node name="ShopItems" type="Panel" parent="." unique_id=1993819002]
+offset_left = 82.0
+offset_top = 161.0
+offset_right = 1064.0
+offset_bottom = 568.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_bdmwb")
+
+[node name="OrnamentPink" type="TextureRect" parent="ShopItems" unique_id=894769334]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 38.0
+offset_right = 133.0
+offset_bottom = 132.0
+texture = ExtResource("1_1l46r")
+
+[node name="OrnamentBlue" type="TextureRect" parent="ShopItems" unique_id=451173769]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 155.0
+offset_right = 128.0
+offset_bottom = 249.0
+texture = ExtResource("2_032fp")
+
+[node name="OrnamentGreen" type="TextureRect" parent="ShopItems" unique_id=1024655451]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 277.0
+offset_right = 127.0
+offset_bottom = 371.0
+texture = ExtResource("3_2fc2m")
+
+[node name="PinkBuy" type="Button" parent="." unique_id=529146080]
+offset_left = 410.0
+offset_top = 202.0
+offset_right = 618.0
+offset_bottom = 292.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+text = "BUY (25)"
+vertical_icon_alignment = 0
+
+[node name="BlueBuy" type="Button" parent="." unique_id=831437490]
+offset_left = 408.0
+offset_top = 318.0
+offset_right = 616.0
+offset_bottom = 408.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+text = "BUY (150)"
+vertical_icon_alignment = 0
+
+[node name="GreenBuy" type="Button" parent="." unique_id=1096574561]
+offset_left = 408.0
+offset_top = 435.0
+offset_right = 616.0
+offset_bottom = 525.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+text = "BUY (500)"
+vertical_icon_alignment = 0
+
+[node name="PinkDescription" type="RichTextLabel" parent="." unique_id=1699323428]
+offset_left = 219.0
+offset_top = 199.0
+offset_right = 389.0
+offset_bottom = 301.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a pink ornament for your tree! Increases click amount by 2. "
+
+[node name="BlueDescription" type="RichTextLabel" parent="." unique_id=511105616]
+offset_left = 219.0
+offset_top = 320.0
+offset_right = 389.0
+offset_bottom = 422.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a blue ornament for your tree! Increases click amount by 5. "
+
+[node name="GreenDescription" type="RichTextLabel" parent="." unique_id=276815392]
+offset_left = 219.0
+offset_top = 442.0
+offset_right = 389.0
+offset_bottom = 544.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a green ornament for your tree! Increases click amount by 15. "
+
+[node name="ShopButton" type="Button" parent="." unique_id=1253299620]
+offset_left = 856.0
+offset_top = 63.0
+offset_right = 1056.0
+offset_bottom = 138.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 48
+text = "MAIN"
+
+[connection signal="pressed" from="PinkBuy" to="." method="_on_pink_buy_pressed"]
+[connection signal="pressed" from="BlueBuy" to="." method="_on_blue_buy_pressed"]
+[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]

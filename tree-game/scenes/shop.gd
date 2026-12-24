@@ -1,0 +1,43 @@
+extends Node2D
+
+@onready var pinkButton = $PinkBuy
+@onready var blueButton = $BlueBuy
+@onready var greenButton = $GreenBuy
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	if Global.pinkBought:
+		pinkButton.text = "BOUGHT"
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+	
+
+func _on_pink_buy_pressed() -> void:
+	if Global.points >= 25 and not Global.pinkBought:
+		Global.clickAmount = Global.clickAmount + 2
+		pinkButton.text = "BOUGHT"
+		Global.points = Global.points - 25
+		Global.pinkBought = true
+	elif Global.pinkBought:
+		pinkButton.text = "BOUGHT"
+	else:
+		pinkButton.text = "CAN'T BUY"
+
+
+func _on_shop_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/main.tscn")
+
+
+func _on_blue_buy_pressed() -> void:
+	if Global.points >= 150 and not Global.blueBought:
+		Global.clickAmount = Global.clickAmount + 5
+		blueButton.text = "BOUGHT"
+		Global.points = Global.points - 150
+		Global.blueBought = true
+	elif Global.blueBought:
+		blueButton.text = "BOUGHT"
+	else:
+		blueButton.text = "CAN'T BUY"

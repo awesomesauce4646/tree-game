@@ -1,0 +1,418 @@
+[gd_scene format=3 uid="uid://d08rnf5ug1nph"]
+
+[ext_resource type="Script" uid="uid://dgccf5u40juvn" path="res://main.gd" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://bybp0yod86wym" path="res://images/tree.png" id="2_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://bmdb0gyumoo0c" path="res://images/ornament1.png" id="4_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://o2krtweh2ow4" path="res://images/ornament2.png" id="4_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://2oajsy5smbo4" path="res://images/snow.png" id="4_tbgi4"]
+[ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="4_tefeu"]
+[ext_resource type="FontFile" uid="uid://biyxs8jkavh4o" path="res://DynaPuff-VariableFont_wdth,wght.ttf" id="5_o6xl0"]
+
+[node name="Main" type="Node2D" unique_id=778617934]
+script = ExtResource("1_sugp2")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=739948217]
+offset_right = 1151.0
+offset_bottom = 648.0
+color = Color(0.0053218803, 0, 0.14293554, 1)
+
+[node name="TreeClicker" type="TextureButton" parent="." unique_id=342571613]
+offset_left = 369.0
+offset_top = 138.0
+offset_right = 728.0
+offset_bottom = 611.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("2_jyhfs")
+stretch_mode = 0
+
+[node name="OrnamentPink" type="TextureRect" parent="TreeClicker" unique_id=583375066]
+visible = false
+layout_mode = 0
+offset_left = 40.0
+offset_top = 286.0
+offset_right = 84.0
+offset_bottom = 331.0
+texture = ExtResource("4_jyhfs")
+expand_mode = 1
+
+[node name="OrnamentPink2" type="TextureRect" parent="TreeClicker" unique_id=615659196]
+visible = false
+layout_mode = 0
+offset_left = 113.0
+offset_top = 168.0
+offset_right = 157.0
+offset_bottom = 213.0
+texture = ExtResource("4_jyhfs")
+expand_mode = 1
+
+[node name="OrnamentPink3" type="TextureRect" parent="TreeClicker" unique_id=1372592896]
+visible = false
+layout_mode = 0
+offset_left = 241.0
+offset_top = 219.0
+offset_right = 285.0
+offset_bottom = 264.0
+texture = ExtResource("4_jyhfs")
+expand_mode = 1
+
+[node name="OrnamentBlue" type="TextureRect" parent="TreeClicker" unique_id=309371123]
+visible = false
+layout_mode = 0
+offset_left = 147.0
+offset_top = 262.0
+offset_right = 189.0
+offset_bottom = 306.0
+texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="OrnamentBlue2" type="TextureRect" parent="TreeClicker" unique_id=473597438]
+visible = false
+layout_mode = 0
+offset_left = 186.0
+offset_top = 130.0
+offset_right = 228.0
+offset_bottom = 174.0
+texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="OrnamentBlue3" type="TextureRect" parent="TreeClicker" unique_id=1771893120]
+visible = false
+layout_mode = 0
+offset_left = 289.0
+offset_top = 280.0
+offset_right = 331.0
+offset_bottom = 324.0
+texture = ExtResource("4_o6xl0")
+expand_mode = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=387494168]
+clip_contents = false
+offset_left = 367.0
+offset_top = 15.0
+offset_right = 764.0
+offset_bottom = 93.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("5_o6xl0")
+theme_override_font_sizes/normal_font_size = 64
+text = "Tree Clicker"
+fit_content = true
+
+[node name="ScoreText" type="RichTextLabel" parent="." unique_id=155887397]
+offset_left = 43.0
+offset_top = 30.0
+offset_right = 284.0
+offset_bottom = 104.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("4_tefeu")
+theme_override_font_sizes/normal_font_size = 48
+text = "Points: 0"
+
+[node name="ShopButton" type="Button" parent="." unique_id=640585130]
+offset_left = 878.0
+offset_top = 15.0
+offset_right = 1078.0
+offset_bottom = 90.0
+theme_override_fonts/font = ExtResource("4_tefeu")
+theme_override_font_sizes/font_size = 48
+text = "SHOP"
+
+[node name="Snow" type="TextureRect" parent="." unique_id=1833554861]
+offset_left = 82.0
+offset_top = 151.0
+offset_right = 108.0
+offset_bottom = 176.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow" type="TextureRect" parent="Snow" unique_id=1095583858]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 321.0
+offset_right = 51.0
+offset_bottom = 346.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow2" type="TextureRect" parent="Snow" unique_id=978183586]
+layout_mode = 0
+offset_left = 703.0
+offset_top = 26.0
+offset_right = 729.0
+offset_bottom = 51.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow23" type="TextureRect" parent="Snow" unique_id=1879256561]
+layout_mode = 0
+offset_left = 127.0
+offset_top = 4.0
+offset_right = 153.0
+offset_bottom = 29.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow3" type="TextureRect" parent="Snow" unique_id=1175024998]
+layout_mode = 0
+offset_left = -35.0
+offset_top = 192.0
+offset_right = -9.0
+offset_bottom = 217.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow4" type="TextureRect" parent="Snow" unique_id=512037799]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 260.0
+offset_right = 210.0
+offset_bottom = 285.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow5" type="TextureRect" parent="Snow" unique_id=1668288861]
+layout_mode = 0
+offset_left = 223.0
+offset_top = 118.0
+offset_right = 249.0
+offset_bottom = 143.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow6" type="TextureRect" parent="Snow" unique_id=1466515458]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 136.0
+offset_right = 114.0
+offset_bottom = 161.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow7" type="TextureRect" parent="Snow" unique_id=1256389719]
+layout_mode = 0
+offset_left = 199.0
+offset_top = 422.0
+offset_right = 225.0
+offset_bottom = 447.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow8" type="TextureRect" parent="Snow" unique_id=859383975]
+layout_mode = 0
+offset_left = 607.0
+offset_top = 110.0
+offset_right = 633.0
+offset_bottom = 135.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow9" type="TextureRect" parent="Snow" unique_id=769823219]
+layout_mode = 0
+offset_left = 572.0
+offset_top = 416.0
+offset_right = 598.0
+offset_bottom = 441.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow10" type="TextureRect" parent="Snow" unique_id=515115939]
+layout_mode = 0
+offset_left = 768.0
+offset_top = 163.0
+offset_right = 794.0
+offset_bottom = 188.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow11" type="TextureRect" parent="Snow" unique_id=834207803]
+layout_mode = 0
+offset_left = 696.0
+offset_top = 405.0
+offset_right = 722.0
+offset_bottom = 430.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow12" type="TextureRect" parent="Snow" unique_id=104690533]
+layout_mode = 0
+offset_left = 809.0
+offset_top = 423.0
+offset_right = 835.0
+offset_bottom = 448.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow13" type="TextureRect" parent="Snow" unique_id=1725763451]
+layout_mode = 0
+offset_left = 898.0
+offset_top = 285.0
+offset_right = 924.0
+offset_bottom = 310.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow14" type="TextureRect" parent="Snow" unique_id=863370369]
+layout_mode = 0
+offset_left = 915.0
+offset_top = 109.0
+offset_right = 941.0
+offset_bottom = 134.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow15" type="TextureRect" parent="Snow" unique_id=2000608366]
+layout_mode = 0
+offset_left = 848.0
+offset_top = 6.0
+offset_right = 874.0
+offset_bottom = 31.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow16" type="TextureRect" parent="Snow" unique_id=1804677785]
+layout_mode = 0
+offset_left = 965.0
+offset_top = 411.0
+offset_right = 991.0
+offset_bottom = 436.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow17" type="TextureRect" parent="Snow" unique_id=1964182178]
+layout_mode = 0
+offset_left = -49.0
+offset_top = 434.0
+offset_right = -23.0
+offset_bottom = 459.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow18" type="TextureRect" parent="Snow" unique_id=166709109]
+layout_mode = 0
+offset_left = 190.0
+offset_top = -99.0
+offset_right = 216.0
+offset_bottom = -74.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow19" type="TextureRect" parent="Snow" unique_id=1468162968]
+layout_mode = 0
+offset_left = 707.0
+offset_top = -109.0
+offset_right = 733.0
+offset_bottom = -84.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow20" type="TextureRect" parent="Snow" unique_id=815570774]
+layout_mode = 0
+offset_left = 1028.0
+offset_top = -99.0
+offset_right = 1054.0
+offset_bottom = -74.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow21" type="TextureRect" parent="Snow" unique_id=1952358624]
+layout_mode = 0
+offset_left = 1024.0
+offset_top = 30.0
+offset_right = 1050.0
+offset_bottom = 55.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow22" type="TextureRect" parent="Snow" unique_id=813904236]
+layout_mode = 0
+offset_left = 1008.0
+offset_top = 200.0
+offset_right = 1034.0
+offset_bottom = 225.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow24" type="TextureRect" parent="Snow" unique_id=207546150]
+layout_mode = 0
+offset_left = 703.0
+offset_top = 26.0
+offset_right = 729.0
+offset_bottom = 51.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow25" type="TextureRect" parent="Snow" unique_id=501378946]
+layout_mode = 0
+offset_left = 343.0
+offset_top = 87.0
+offset_right = 369.0
+offset_bottom = 112.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow26" type="TextureRect" parent="Snow" unique_id=32952864]
+layout_mode = 0
+offset_left = 247.0
+offset_top = -6.0
+offset_right = 273.0
+offset_bottom = 19.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow27" type="TextureRect" parent="Snow" unique_id=1105296630]
+layout_mode = 0
+offset_left = 378.0
+offset_top = -15.0
+offset_right = 404.0
+offset_bottom = 10.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow28" type="TextureRect" parent="Snow" unique_id=447510682]
+layout_mode = 0
+offset_left = 316.0
+offset_top = 398.0
+offset_right = 342.0
+offset_bottom = 423.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow29" type="TextureRect" parent="Snow" unique_id=314272545]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 423.0
+offset_right = 105.0
+offset_bottom = 448.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow30" type="TextureRect" parent="Snow" unique_id=34124859]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 3.0
+offset_right = 602.0
+offset_bottom = 28.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow31" type="TextureRect" parent="Snow" unique_id=681736513]
+layout_mode = 0
+offset_left = 662.0
+offset_top = 208.0
+offset_right = 688.0
+offset_bottom = 233.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[node name="Snow32" type="TextureRect" parent="Snow" unique_id=10067163]
+layout_mode = 0
+offset_left = 765.0
+offset_top = 293.0
+offset_right = 791.0
+offset_bottom = 318.0
+texture = ExtResource("4_tbgi4")
+expand_mode = 1
+
+[connection signal="button_down" from="TreeClicker" to="." method="_on_tree_clicker_button_down"]
+[connection signal="button_up" from="TreeClicker" to="." method="_on_tree_clicker_button_up"]
+[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]
