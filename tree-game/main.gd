@@ -1,6 +1,7 @@
 extends Node2D
 
-var clickAmount = Global.clickAmount
+var clicked = false
+var snow_timer = 0.0
 
 @onready var tree = $TreeClicker
 @onready var scoreText = $ScoreText
@@ -18,20 +19,17 @@ var clickAmount = Global.clickAmount
 @onready var greenTwo = $TreeClicker/OrnamentGreen2
 @onready var greenThree = $TreeClicker/OrnamentGreen3
 @onready var greenFour = $TreeClicker/OrnamentGreen4
+@onready var snow = $SnowParticles
+@onready var clickPointsText = $ClickPoints
+
 
 var treeScale: Vector2
-var pinkScale: Vector2
-var blueScale: Vector2
-var greenScale: Vector2
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	snow.speed_scale = 0.25
 	tree.pivot_offset = tree.size * 0.5
-
 	treeScale = tree.scale
-	pinkScale = pinkOne.scale
-	blueScale = blueOne.scale
-	greenScale = greenOne.scale
 
 	if Global.pinkBought:
 		pinkOne.show()
@@ -56,7 +54,12 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	scoreText.text = str(Global.points)
 
-
+	if snow_timer > 0.0:
+		snow_timer -= delta
+		if snow_timer <= 0.0:
+			snow.speed_scale = 0.25
+			clicked = false
+			clickPointsText.hide()
 
 
 func _on_shop_button_pressed() -> void:
@@ -64,38 +67,16 @@ func _on_shop_button_pressed() -> void:
 
 
 func _on_tree_clicker_button_down() -> void:
-	Global.points += clickAmount
-	tree.scale = treeScale * .9
-	pinkOne.scale = pinkScale * 0.9
-	pinkTwo.scale = pinkScale * 0.9
-	pinkThree.scale = pinkScale * 0.9
-	pinkFour.scale = pinkScale * 0.9
-	pinkFive.scale = pinkScale * 0.9
-	blueOne.scale = blueScale * .9
-	blueTwo.scale = blueScale * .9
-	blueThree.scale = blueScale * .9
-	blueFour.scale = blueScale * .9
-	blueFive.scale = blueScale * .9
-	greenOne.scale = greenScale * .9
-	greenTwo.scale = greenScale * .9
-	greenThree.scale = greenScale * .9
-	greenFour.scale = greenScale * .9
+	clicked = true
+	snow.speed_scale = 0.5
+	snow_timer = .75
 
+	Global.points += Global.clickAmount
+	tree.scale = treeScale * 0.9
+	clickPointsText.text = "+" + str(Global.clickAmount)
+	clickPointsText.position = Vector2(randi_range(120, 920), randi_range(80, 420))
+	clickPointsText.show()
 
 
 func _on_tree_clicker_button_up() -> void:
 	tree.scale = treeScale
-	pinkOne.scale = pinkScale
-	pinkTwo.scale = pinkScale
-	pinkThree.scale = pinkScale
-	pinkFour.scale = pinkScale
-	pinkFive.scale = pinkScale
-	blueOne.scale = blueScale
-	blueTwo.scale = blueScale
-	blueThree.scale = blueScale
-	blueFour.scale = blueScale
-	blueFive.scale = blueScale
-	greenOne.scale = greenScale
-	greenTwo.scale = greenScale
-	greenThree.scale = greenScale
-	greenFour.scale = greenScale

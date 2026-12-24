@@ -42,6 +42,29 @@ offset_right = 1151.0
 offset_bottom = 648.0
 color = Color(0.0053218803, 0, 0.14293554, 1)
 
+[node name="SnowParticles" type="CPUParticles2D" parent="." unique_id=1751427310]
+position = Vector2(554.00006, -31)
+scale = Vector2(11.880001, 1)
+amount = 50
+texture = ExtResource("4_tbgi4")
+lifetime = 2.0
+speed_scale = 0.0
+randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(50, 1)
+gravity = Vector2(10, 980)
+
+[node name="ClickPoints" type="RichTextLabel" parent="." unique_id=1538688247]
+visible = false
+offset_left = 716.0
+offset_top = 203.0
+offset_right = 833.0
+offset_bottom = 305.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/normal_font = ExtResource("4_tefeu")
+theme_override_font_sizes/normal_font_size = 80
+text = "+1"
+
 [node name="TreeClicker" type="TextureButton" parent="." unique_id=342571613]
 offset_left = 369.0
 offset_top = 138.0
@@ -215,6 +238,7 @@ theme_override_font_sizes/normal_font_size = 48
 text = "Points: 0"
 
 [node name="Snow" type="TextureRect" parent="." unique_id=1833554861]
+visible = false
 offset_left = 82.0
 offset_top = 151.0
 offset_right = 108.0
