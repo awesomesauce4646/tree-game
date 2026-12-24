@@ -8,6 +8,31 @@
 [ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="4_tefeu"]
 [ext_resource type="FontFile" uid="uid://biyxs8jkavh4o" path="res://DynaPuff-VariableFont_wdth,wght.ttf" id="5_o6xl0"]
 [ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="5_tipki"]
+[ext_resource type="StyleBox" uid="uid://cruhxy0sjxpuw" path="res://greenbutton.tres" id="8_85g3d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85g3d"]
+bg_color = Color(0, 0.31764707, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6484881, 0.6484881, 0.6484881, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_choun"]
+bg_color = Color(2.8878452e-07, 0.3894277, 0.26457304, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.71129656, 0.71129656, 0.7112965, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
 
 [node name="Main" type="Node2D" unique_id=778617934]
 script = ExtResource("1_sugp2")
@@ -188,15 +213,6 @@ theme_override_constants/outline_size = 10
 theme_override_fonts/normal_font = ExtResource("4_tefeu")
 theme_override_font_sizes/normal_font_size = 48
 text = "Points: 0"
-
-[node name="ShopButton" type="Button" parent="." unique_id=640585130]
-offset_left = 878.0
-offset_top = 15.0
-offset_right = 1078.0
-offset_bottom = 90.0
-theme_override_fonts/font = ExtResource("4_tefeu")
-theme_override_font_sizes/font_size = 48
-text = "SHOP"
 
 [node name="Snow" type="TextureRect" parent="." unique_id=1833554861]
 offset_left = 82.0
@@ -493,6 +509,19 @@ offset_right = 791.0
 offset_bottom = 318.0
 texture = ExtResource("4_tbgi4")
 expand_mode = 1
+
+[node name="ShopButton" type="Button" parent="." unique_id=497255215]
+offset_left = 856.0
+offset_top = 15.0
+offset_right = 1056.0
+offset_bottom = 90.0
+theme_override_fonts/font = ExtResource("4_tefeu")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("8_85g3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_85g3d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_choun")
+text = "SHOP
+"
 
 [connection signal="button_down" from="TreeClicker" to="." method="_on_tree_clicker_button_down"]
 [connection signal="button_up" from="TreeClicker" to="." method="_on_tree_clicker_button_up"]

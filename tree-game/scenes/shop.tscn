@@ -6,9 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://o2krtweh2ow4" path="res://images/ornament2.png" id="2_032fp"]
 [ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="3_2fc2m"]
 [ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="5_2fc2m"]
+[ext_resource type="StyleBox" uid="uid://cjld7y3muer7f" path="res://redbutton.tres" id="7_ajxib"]
+[ext_resource type="StyleBox" uid="uid://cruhxy0sjxpuw" path="res://greenbutton.tres" id="8_y6sft"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7304a"]
-bg_color = Color(0.9999997, 0.015384224, 0.19587177, 0.50980395)
+bg_color = Color(1, 0.015686275, 0.19607843, 0.50980395)
 border_width_left = 10
 border_width_top = 10
 border_width_right = 10
@@ -22,6 +24,54 @@ border_width_top = 5
 border_width_right = 5
 border_width_bottom = 5
 border_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1v8qu"]
+bg_color = Color(0.70884436, 0, 0.12436641, 0.50980395)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.52906674, 0.5290667, 0.5290667, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_heatd"]
+bg_color = Color(0.84499204, 0.00012846098, 0.15660924, 0.50980395)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.71129656, 0.71129656, 0.7112965, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m4ofw"]
+bg_color = Color(0, 0.31764707, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.6484881, 0.6484881, 0.6484881, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y6sft"]
+bg_color = Color(2.8878452e-07, 0.3894277, 0.26457304, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.71129656, 0.71129656, 0.7112965, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
 
 [node name="Shop" type="Node2D" unique_id=1388141772]
 script = ExtResource("1_032fp")
@@ -85,26 +135,35 @@ offset_right = 618.0
 offset_bottom = 292.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
 text = "BUY (25)"
 vertical_icon_alignment = 0
 
-[node name="BlueBuy" type="Button" parent="." unique_id=831437490]
-offset_left = 408.0
-offset_top = 318.0
-offset_right = 616.0
-offset_bottom = 408.0
+[node name="BlueBuy" type="Button" parent="." unique_id=555296712]
+offset_left = 407.0
+offset_top = 317.0
+offset_right = 615.0
+offset_bottom = 407.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
 text = "BUY (150)"
 vertical_icon_alignment = 0
 
-[node name="GreenBuy" type="Button" parent="." unique_id=1096574561]
-offset_left = 408.0
-offset_top = 435.0
-offset_right = 616.0
-offset_bottom = 525.0
+[node name="GreenBuy" type="Button" parent="." unique_id=1191073594]
+offset_left = 405.0
+offset_top = 443.0
+offset_right = 613.0
+offset_bottom = 533.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
 text = "BUY (500)"
 vertical_icon_alignment = 0
 
@@ -132,16 +191,19 @@ offset_bottom = 544.0
 theme_override_fonts/normal_font = ExtResource("5_2fc2m")
 text = "Buy a green ornament for your tree! Increases click amount by 15. "
 
-[node name="ShopButton" type="Button" parent="." unique_id=1253299620]
+[node name="MainButton" type="Button" parent="." unique_id=1253299620]
 offset_left = 856.0
 offset_top = 63.0
 offset_right = 1056.0
 offset_bottom = 138.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("8_y6sft")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m4ofw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_y6sft")
 text = "MAIN"
 
 [connection signal="pressed" from="PinkBuy" to="." method="_on_pink_buy_pressed"]
 [connection signal="pressed" from="BlueBuy" to="." method="_on_blue_buy_pressed"]
 [connection signal="pressed" from="GreenBuy" to="." method="_on_green_buy_pressed"]
-[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="pressed" from="MainButton" to="." method="_on_shop_button_pressed"]
