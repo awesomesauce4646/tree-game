@@ -2,6 +2,7 @@ extends Node2D
 
 var clicked = false
 var snow_timer = 0.0
+var auto_click_timer = 0.0
 
 @onready var tree = $TreeClicker
 @onready var scoreText = $ScoreText
@@ -19,9 +20,16 @@ var snow_timer = 0.0
 @onready var greenTwo = $TreeClicker/OrnamentGreen2
 @onready var greenThree = $TreeClicker/OrnamentGreen3
 @onready var greenFour = $TreeClicker/OrnamentGreen4
+
+@onready var purpleGift = $TreeClicker/PurpleGift
+@onready var orangeGift = $TreeClicker/OrangeGift
+@onready var blueGift = $TreeClicker/BlueGift
+
 @onready var snow = $SnowParticles
 @onready var clickPointsText = $ClickPoints
 @onready var sound = $Jingle
+
+@onready var autoText = $AutoClickPoints
 
 var treeScale: Vector2
 
@@ -48,11 +56,26 @@ func _ready() -> void:
 		greenTwo.show()
 		greenThree.show()
 		greenFour.show()
+	if Global.purpleGiftBought:
+		purpleGift.show()
+		autoText.text = "+" + str(Global.autoClickAmount) + " per second (auto)"
+	if Global.orangeGiftBought:
+		orangeGift.show()
+		autoText.text = "+" + str(Global.autoClickAmount) + " per second (auto)"
+	if Global.blueGiftBought:
+		blueGift.show() 
+		autoText.text = "+" + str(Global.autoClickAmount) + " per second (auto)"
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	scoreText.text = str(Global.points)
+
+	if Global.autoClickAmount > 0:
+		auto_click_timer += delta
+		if auto_click_timer >= 1.0:
+			auto_click_timer -= 1.0
+			Global.points += Global.autoClickAmount
 
 	if snow_timer > 0.0:
 		snow_timer -= delta

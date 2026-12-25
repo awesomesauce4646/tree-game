@@ -6,7 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://o2krtweh2ow4" path="res://images/ornament2.png" id="2_032fp"]
 [ext_resource type="Texture2D" uid="uid://dmla1u1nepj3t" path="res://images/ornament3.png" id="3_2fc2m"]
 [ext_resource type="FontFile" uid="uid://cqoikp38kb6us" path="res://FuzzyBubbles-Regular.ttf" id="5_2fc2m"]
+[ext_resource type="Texture2D" uid="uid://dbyt4jcv2646y" path="res://images/gift2.png" id="6_1v8qu"]
+[ext_resource type="Texture2D" uid="uid://bh5q5bgk77x1i" path="res://images/gift3.png" id="7_44xle"]
 [ext_resource type="StyleBox" uid="uid://cjld7y3muer7f" path="res://redbutton.tres" id="7_ajxib"]
+[ext_resource type="Texture2D" uid="uid://idfpj0an1pou" path="res://images/gift1.png" id="8_24it5"]
 [ext_resource type="StyleBox" uid="uid://cruhxy0sjxpuw" path="res://greenbutton.tres" id="8_y6sft"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7304a"]
@@ -90,10 +93,10 @@ offset_bottom = 648.0
 color = Color(0, 0.42093447, 0.28520456, 1)
 
 [node name="ShopBackground" type="Panel" parent="." unique_id=2095739577]
-offset_left = 34.0
-offset_top = 33.0
-offset_right = 1114.0
-offset_bottom = 615.0
+offset_left = 24.0
+offset_top = 25.0
+offset_right = 1135.0
+offset_bottom = 630.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_7304a")
 
 [node name="Title" type="RichTextLabel" parent="." unique_id=248308188]
@@ -106,41 +109,67 @@ theme_override_font_sizes/normal_font_size = 64
 text = "SHOP"
 
 [node name="ShopItems" type="Panel" parent="." unique_id=1993819002]
-offset_left = 82.0
+offset_left = 61.0
 offset_top = 161.0
-offset_right = 1064.0
-offset_bottom = 568.0
+offset_right = 1100.0
+offset_bottom = 587.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_bdmwb")
 
 [node name="OrnamentPink" type="TextureRect" parent="ShopItems" unique_id=894769334]
 layout_mode = 0
-offset_left = 42.0
-offset_top = 38.0
-offset_right = 133.0
-offset_bottom = 132.0
+offset_left = 37.0
+offset_top = 56.0
+offset_right = 128.0
+offset_bottom = 150.0
 texture = ExtResource("1_1l46r")
 
 [node name="OrnamentBlue" type="TextureRect" parent="ShopItems" unique_id=451173769]
 layout_mode = 0
-offset_left = 37.0
-offset_top = 155.0
-offset_right = 128.0
-offset_bottom = 249.0
+offset_left = 32.0
+offset_top = 173.0
+offset_right = 123.0
+offset_bottom = 267.0
 texture = ExtResource("2_032fp")
 
 [node name="OrnamentGreen" type="TextureRect" parent="ShopItems" unique_id=1024655451]
 layout_mode = 0
-offset_left = 36.0
-offset_top = 277.0
-offset_right = 127.0
-offset_bottom = 371.0
+offset_left = 31.0
+offset_top = 295.0
+offset_right = 122.0
+offset_bottom = 389.0
 texture = ExtResource("3_2fc2m")
 
+[node name="PurpleGift" type="TextureRect" parent="ShopItems" unique_id=1507619641]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 42.0
+offset_right = 602.0
+offset_bottom = 150.0
+texture = ExtResource("6_1v8qu")
+expand_mode = 1
+
+[node name="OrangeGift" type="TextureRect" parent="ShopItems" unique_id=214730021]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 189.0
+offset_right = 600.0
+offset_bottom = 259.0
+texture = ExtResource("7_44xle")
+expand_mode = 1
+
+[node name="BlueGift" type="TextureRect" parent="ShopItems" unique_id=654337412]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 296.0
+offset_right = 616.0
+offset_bottom = 391.0
+texture = ExtResource("8_24it5")
+
 [node name="PinkBuy" type="Button" parent="." unique_id=529146080]
-offset_left = 410.0
-offset_top = 202.0
-offset_right = 618.0
-offset_bottom = 292.0
+offset_left = 338.0
+offset_top = 225.0
+offset_right = 546.0
+offset_bottom = 315.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = ExtResource("7_ajxib")
@@ -150,10 +179,10 @@ text = "BUY (25)"
 vertical_icon_alignment = 0
 
 [node name="BlueBuy" type="Button" parent="." unique_id=555296712]
-offset_left = 407.0
-offset_top = 317.0
-offset_right = 615.0
-offset_bottom = 407.0
+offset_left = 335.0
+offset_top = 340.0
+offset_right = 543.0
+offset_bottom = 430.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = ExtResource("7_ajxib")
@@ -163,10 +192,10 @@ text = "BUY (150)"
 vertical_icon_alignment = 0
 
 [node name="GreenBuy" type="Button" parent="." unique_id=1191073594]
-offset_left = 405.0
-offset_top = 443.0
-offset_right = 613.0
-offset_bottom = 533.0
+offset_left = 333.0
+offset_top = 466.0
+offset_right = 541.0
+offset_bottom = 556.0
 theme_override_fonts/font = ExtResource("5_2fc2m")
 theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = ExtResource("7_ajxib")
@@ -176,28 +205,91 @@ text = "BUY (500)"
 vertical_icon_alignment = 0
 
 [node name="PinkDescription" type="RichTextLabel" parent="." unique_id=1699323428]
-offset_left = 219.0
-offset_top = 199.0
-offset_right = 389.0
-offset_bottom = 301.0
+offset_left = 195.0
+offset_top = 217.0
+offset_right = 328.0
+offset_bottom = 338.0
 theme_override_fonts/normal_font = ExtResource("5_2fc2m")
 text = "Buy a pink ornament for your tree! Increases click amount by 2. "
 
 [node name="BlueDescription" type="RichTextLabel" parent="." unique_id=511105616]
-offset_left = 219.0
-offset_top = 320.0
-offset_right = 389.0
-offset_bottom = 422.0
+offset_left = 195.0
+offset_top = 338.0
+offset_right = 323.0
+offset_bottom = 449.0
 theme_override_fonts/normal_font = ExtResource("5_2fc2m")
 text = "Buy a blue ornament for your tree! Increases click amount by 5. "
 
 [node name="GreenDescription" type="RichTextLabel" parent="." unique_id=276815392]
-offset_left = 219.0
-offset_top = 442.0
-offset_right = 389.0
-offset_bottom = 544.0
+offset_left = 195.0
+offset_top = 460.0
+offset_right = 350.0
+offset_bottom = 570.0
 theme_override_fonts/normal_font = ExtResource("5_2fc2m")
 text = "Buy a green ornament for your tree! Increases click amount by 15. "
+
+[node name="PurpleGiftBuy" type="Button" parent="." unique_id=2002366132]
+offset_left = 867.0
+offset_top = 225.0
+offset_right = 1075.0
+offset_bottom = 315.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
+text = "BUY (75)"
+vertical_icon_alignment = 0
+
+[node name="OrangeGiftBuy" type="Button" parent="." unique_id=1783689580]
+offset_left = 864.0
+offset_top = 340.0
+offset_right = 1072.0
+offset_bottom = 430.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
+text = "BUY (325)"
+vertical_icon_alignment = 0
+
+[node name="BlueGiftBuy" type="Button" parent="." unique_id=567680740]
+offset_left = 862.0
+offset_top = 466.0
+offset_right = 1070.0
+offset_bottom = 556.0
+theme_override_fonts/font = ExtResource("5_2fc2m")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = ExtResource("7_ajxib")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1v8qu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_heatd")
+text = "BUY (750)"
+vertical_icon_alignment = 0
+
+[node name="PurpleGiftDescription" type="RichTextLabel" parent="." unique_id=856790723]
+offset_left = 681.0
+offset_top = 222.0
+offset_right = 851.0
+offset_bottom = 324.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a purple gift for your tree! Increases auto click amount by 1. "
+
+[node name="OrangeGiftDescription" type="RichTextLabel" parent="." unique_id=965856836]
+offset_left = 681.0
+offset_top = 343.0
+offset_right = 851.0
+offset_bottom = 445.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a purple gift for your tree! Increases auto click amount by 5. "
+
+[node name="BlueGiftDescription" type="RichTextLabel" parent="." unique_id=1151305921]
+offset_left = 681.0
+offset_top = 465.0
+offset_right = 851.0
+offset_bottom = 567.0
+theme_override_fonts/normal_font = ExtResource("5_2fc2m")
+text = "Buy a purple gift for your tree! Increases auto click amount by 10. "
 
 [node name="MainButton" type="Button" parent="." unique_id=1253299620]
 offset_left = 856.0
@@ -224,4 +316,7 @@ text = "Points: 0"
 [connection signal="pressed" from="PinkBuy" to="." method="_on_pink_buy_pressed"]
 [connection signal="pressed" from="BlueBuy" to="." method="_on_blue_buy_pressed"]
 [connection signal="pressed" from="GreenBuy" to="." method="_on_green_buy_pressed"]
+[connection signal="pressed" from="PurpleGiftBuy" to="." method="_on_purple_gift_buy_pressed"]
+[connection signal="pressed" from="OrangeGiftBuy" to="." method="_on_orange_gift_buy_pressed"]
+[connection signal="pressed" from="BlueGiftBuy" to="." method="_on_blue_gift_buy_pressed"]
 [connection signal="pressed" from="MainButton" to="." method="_on_shop_button_pressed"]
